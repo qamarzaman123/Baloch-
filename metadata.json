@@ -1,0 +1,6 @@
+{
+  "name": "Voice Boss",
+  "description": "Always-listening Roman Urdu, Urdu, and English voice assistant that opens apps, places phone and WhatsApp calls, and sends WhatsApp messages automatically.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

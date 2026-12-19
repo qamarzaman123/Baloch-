@@ -1,0 +1,73 @@
+<resources>
+    <string name="app_name">Voice Boss</string>
+    <string name="accessibility_service_label">Voice Boss Auto Control</string>
+    <string name="accessibility_service_description">WhatsApp messages ko khud Send karne aur WhatsApp voice call button dabane ke liye istemal hoti hai — sirf jab aap voice command dein.</string>
+
+    <string name="notification_channel_name">Voice Boss Background Listening</string>
+    <string name="notification_channel_description">Shows when Voice Boss is listening for Hello Boss in the background.</string>
+    <string name="notification_title_standby">Voice Boss • Standby</string>
+    <string name="notification_text_standby">\"Hello Boss\" bol kar command dein</string>
+    <string name="notification_title_active">Voice Boss • Sun raha hai</string>
+    <string name="notification_text_active">Apni command bolein...</string>
+    <string name="notification_action_stop">Band karein</string>
+    <string name="notification_action_listen">Sunain</string>
+
+    <string name="nav_home">Boss</string>
+    <string name="nav_history">History</string>
+    <string name="nav_setup">Setup</string>
+
+    <string name="status_listening">Sun raha hai</string>
+    <string name="status_standby">Wake Word Ready</string>
+    <string name="status_processing">Kaam ho raha hai</string>
+    <string name="status_idle">Band hai</string>
+
+    <string name="hint_say_wake_word">\"Hello Boss\" bol kar shuru karein</string>
+    <string name="hint_speak_command">Ab bolein: WhatsApp kholo, Rehan ko call karo…</string>
+    <string name="hint_tap_mic">Mic dabayein ya Always Listening on karein</string>
+
+    <string name="label_you_said">Aap ne bola</string>
+    <string name="label_boss_did">Voice Boss ne kiya</string>
+    <string name="label_always_listening">Hamesha Sunna</string>
+    <string name="label_always_listening_sub">Background me \"Hello Boss\" ka intezar</string>
+    <string name="label_empty_said">Abhi kuch nahi bola…</string>
+    <string name="label_empty_action">Command ka intezar hai…</string>
+
+    <string name="setup_banner_title">Ek dafa Permission setup karein</string>
+    <string name="setup_banner_sub">Full auto WhatsApp send &amp; call ke liye zaroori</string>
+    <string name="setup_banner_cta">Setup karein</string>
+
+    <string name="cd_mic_button">Voice Boss microphone button</string>
+    <string name="cd_open_setup">Open permissions setup</string>
+    <string name="cd_clear_history">Clear command history</string>
+    <string name="cd_replay_command">Try this command again</string>
+    <string name="cd_status_granted">Permission granted</string>
+    <string name="cd_status_missing">Permission needed</string>
+
+    <string name="history_title">Command History</string>
+    <string name="history_empty_title">Abhi koi command nahi</string>
+    <string name="history_empty_sub">Mic dabayein ya \"Hello Boss\" bol kar pehla kaam karwayein.</string>
+    <string name="history_clear">Saaf karein</string>
+
+    <string name="setup_title">Full Auto Setup</string>
+    <string name="setup_subtitle">Bas ek dafa ye permissions on karein, phir Voice Boss khud sab karega.</string>
+    <string name="setup_mic_title">Microphone (Zaroori)</string>
+    <string name="setup_mic_sub">\"Hello Boss\" aur aapki voice commands sunne ke liye</string>
+    <string name="setup_contacts_title">Contacts</string>
+    <string name="setup_contacts_sub">Rehan, Ammi ya kisi bhi naam ka number dhoondhne ke liye</string>
+    <string name="setup_phone_title">Direct Call</string>
+    <string name="setup_phone_sub">Khud call milane ke liye (bina dial button dabaye)</string>
+    <string name="setup_notif_title">Background Notification</string>
+    <string name="setup_notif_sub">Home screen par hamesha sunte rehne ke liye</string>
+    <string name="setup_a11y_title">Accessibility Service (Full Auto)</string>
+    <string name="setup_a11y_sub">WhatsApp message khud Send aur WhatsApp Call button dabane ke liye</string>
+    <string name="setup_btn_allow">Allow</string>
+    <string name="setup_btn_open_settings">Settings kholein</string>
+    <string name="setup_btn_granted">On hai</string>
+    <string name="setup_lang_title">Sunne ki Language</string>
+    <string name="setup_lang_sub">Roman Urdu, Urdu ya English chunain</string>
+    <string name="setup_tts_title">Awaaz me Jawab (TTS)</string>
+    <string name="setup_tts_sub">Wake word aur kaam mukammal hone par bol kar bataye</string>
+    <string name="setup_apk_note_title">APK &amp; Testing Tips</string>
+    <string name="setup_apk_note_sub">Agar Android 13+ par Accessibility grey ho: App Info → ⋮ → Allow restricted settings dabayein, phir yahan wapas aa kar on karein.</string>
+    <string name="setup_demo_title">Commands Try Karein</string>
+</resources>
